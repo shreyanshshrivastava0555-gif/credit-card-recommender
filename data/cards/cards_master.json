@@ -1,0 +1,313 @@
+{
+ "_comment": "Curated multi-country card knowledge base. earn_rates values are effective % return per Plaid personal_finance_category. point_value is cents (USD) or paise-equivalent per point context given in point_value_note.",
+ "cards": [
+  {
+   "id": "hdfc_infinia",
+   "name": "HDFC Infinia Metal",
+   "country": "IN",
+   "issuer": "HDFC Bank",
+   "network": "Visa Infinite",
+   "annual_fee": "₹12,500 (waived on 10L spend)",
+   "base_rate": 3.3,
+   "earn_rates": {
+    "TRAVEL": 16.5,
+    "FOOD_AND_DRINK": 3.3,
+    "GENERAL_MERCHANDISE": 3.3,
+    "ENTERTAINMENT": 3.3,
+    "GENERAL_SERVICES": 3.3,
+    "TRANSPORTATION": 3.3,
+    "PERSONAL_CARE": 3.3,
+    "MEDICAL": 3.3
+   },
+   "point_value_note": "1 RP = INR 1 on SmartBuy flights/hotels; 5x via SmartBuy makes travel ~16.5%",
+   "perks": [
+    "Unlimited domestic+international lounge access",
+    "Club Marriott membership",
+    "Low 2% forex markup",
+    "Golf privileges"
+   ],
+   "best_for": "High spenders in India; flight and hotel bookings via SmartBuy; premium travel",
+   "fx_fee": 2.0
+  },
+  {
+   "id": "axis_atlas",
+   "name": "Axis Bank Atlas",
+   "country": "IN",
+   "issuer": "Axis Bank",
+   "network": "Visa Signature",
+   "annual_fee": "₹5,000",
+   "base_rate": 2.0,
+   "earn_rates": {
+    "TRAVEL": 10.0,
+    "FOOD_AND_DRINK": 2.0,
+    "GENERAL_MERCHANDISE": 2.0,
+    "TRANSPORTATION": 2.0,
+    "ENTERTAINMENT": 2.0
+   },
+   "point_value_note": "EDGE Miles transfer 1:1 to Accor/Marriott/airline partners, ~INR 1/mile",
+   "perks": [
+    "5 EDGE Miles per INR 100 on travel (direct airlines/hotels + Travel Edge)",
+    "Tiered milestone miles",
+    "Lounge access (tier-based)"
+   ],
+   "best_for": "Travel-heavy Indian spenders booking direct with airlines and hotels",
+   "fx_fee": 3.5
+  },
+  {
+   "id": "sbi_cashback",
+   "name": "SBI Cashback Card",
+   "country": "IN",
+   "issuer": "SBI Card",
+   "network": "Visa",
+   "annual_fee": "₹999 (waived on 2L spend)",
+   "base_rate": 1.0,
+   "earn_rates": {
+    "GENERAL_MERCHANDISE": 5.0,
+    "FOOD_AND_DRINK": 5.0,
+    "ENTERTAINMENT": 5.0,
+    "TRAVEL": 1.0,
+    "TRANSPORTATION": 1.0,
+    "GENERAL_SERVICES": 5.0
+   },
+   "point_value_note": "Direct statement cashback; 5% applies to ONLINE spends only (capped INR 5,000/month)",
+   "perks": [
+    "5% cashback on all online spending without merchant restrictions"
+   ],
+   "best_for": "Online shopping in India - Amazon, Flipkart, Swiggy, Zomato, any online merchant",
+   "fx_fee": 3.5
+  },
+  {
+   "id": "icici_amazonpay",
+   "name": "ICICI Amazon Pay",
+   "country": "IN",
+   "issuer": "ICICI Bank",
+   "network": "Visa",
+   "annual_fee": "₹0 — free for life",
+   "base_rate": 1.0,
+   "earn_rates": {
+    "GENERAL_MERCHANDISE": 5.0,
+    "FOOD_AND_DRINK": 2.0,
+    "ENTERTAINMENT": 2.0,
+    "TRAVEL": 1.0
+   },
+   "point_value_note": "5% only on Amazon.in for Prime members (3% non-Prime); 2% on Amazon Pay partner merchants",
+   "perks": [
+    "No annual fee ever",
+    "Instant cashback as Amazon Pay balance"
+   ],
+   "best_for": "Amazon-heavy shoppers in India",
+   "fx_fee": 3.5
+  },
+  {
+   "id": "hdfc_swiggy",
+   "name": "HDFC Swiggy Card",
+   "country": "IN",
+   "issuer": "HDFC Bank",
+   "network": "Mastercard",
+   "annual_fee": "₹500 (waived on 2L spend)",
+   "base_rate": 1.0,
+   "earn_rates": {
+    "FOOD_AND_DRINK": 10.0,
+    "GENERAL_MERCHANDISE": 5.0,
+    "ENTERTAINMENT": 5.0,
+    "TRAVEL": 1.0
+   },
+   "point_value_note": "10% on Swiggy (food delivery, Instamart, Dineout), 5% on other online (caps apply)",
+   "perks": [
+    "Free 3-month Swiggy One membership"
+   ],
+   "best_for": "Food delivery and dining via Swiggy in India",
+   "fx_fee": 3.5
+  },
+  {
+   "id": "chase_sapphire_preferred",
+   "name": "Chase Sapphire Preferred",
+   "country": "US",
+   "issuer": "Chase",
+   "network": "Visa Signature",
+   "annual_fee": "$95",
+   "base_rate": 1.0,
+   "earn_rates": {
+    "TRAVEL": 2.05,
+    "FOOD_AND_DRINK": 6.15,
+    "ENTERTAINMENT": 1.0,
+    "GENERAL_MERCHANDISE": 1.0,
+    "TRANSPORTATION": 2.05,
+    "GENERAL_SERVICES": 1.0
+   },
+   "point_value_note": "3x dining, 2x travel; UR points ~2.05c each (TPG Jun 2026) via transfer partners",
+   "perks": [
+    "25% boost via Chase Travel",
+    "Transfer to Hyatt/United/Southwest",
+    "No FX fee",
+    "$50 hotel credit"
+   ],
+   "best_for": "Dining and travel in the US; first travel card; Hyatt transfers",
+   "fx_fee": 0.0
+  },
+  {
+   "id": "amex_gold",
+   "name": "Amex Gold Card",
+   "country": "US",
+   "issuer": "American Express",
+   "network": "Amex",
+   "annual_fee": "$325",
+   "base_rate": 1.0,
+   "earn_rates": {
+    "FOOD_AND_DRINK": 8.0,
+    "GENERAL_MERCHANDISE": 1.0,
+    "TRAVEL": 6.0,
+    "ENTERTAINMENT": 1.0,
+    "TRANSPORTATION": 1.0
+   },
+   "point_value_note": "4x dining (US restaurants) + 4x US supermarkets, 3x flights; MR ~2.0c each",
+   "perks": [
+    "$120 dining credit",
+    "$120 Uber Cash",
+    "Transfer to ANA/Delta/Avianca"
+   ],
+   "best_for": "Dining and groceries in the US; food-heavy spenders",
+   "fx_fee": 0.0
+  },
+  {
+   "id": "citi_custom_cash",
+   "name": "Citi Custom Cash",
+   "country": "US",
+   "issuer": "Citi",
+   "network": "Mastercard",
+   "annual_fee": "$0",
+   "base_rate": 1.0,
+   "earn_rates": {
+    "FOOD_AND_DRINK": 5.0,
+    "TRANSPORTATION": 5.0,
+    "GENERAL_MERCHANDISE": 1.0,
+    "TRAVEL": 1.0,
+    "ENTERTAINMENT": 1.0,
+    "PERSONAL_CARE": 1.0
+   },
+   "point_value_note": "5% on top eligible category each cycle (up to $500 spend) - auto-adapts",
+   "perks": [
+    "No annual fee",
+    "Category adapts automatically each month"
+   ],
+   "best_for": "One dominant spend category that rotates; no-fee 5% earner",
+   "fx_fee": 3.0
+  },
+  {
+   "id": "capitalone_venture_x",
+   "name": "Capital One Venture X",
+   "country": "US",
+   "issuer": "Capital One",
+   "network": "Visa Infinite",
+   "annual_fee": "$395",
+   "base_rate": 2.0,
+   "earn_rates": {
+    "TRAVEL": 9.25,
+    "FOOD_AND_DRINK": 3.7,
+    "GENERAL_MERCHANDISE": 3.7,
+    "ENTERTAINMENT": 3.7,
+    "TRANSPORTATION": 3.7,
+    "GENERAL_SERVICES": 3.7
+   },
+   "point_value_note": "2x everywhere, 5-10x via Capital One Travel; miles ~1.85c each",
+   "perks": [
+    "$300 travel credit",
+    "10,000 anniversary miles",
+    "Lounge access",
+    "No FX fee"
+   ],
+   "best_for": "Flat-rate earning with premium travel perks; catch-all card",
+   "fx_fee": 0.0
+  },
+  {
+   "id": "bilt_mastercard",
+   "name": "Bilt Mastercard",
+   "country": "US",
+   "issuer": "Wells Fargo / Bilt",
+   "network": "Mastercard",
+   "annual_fee": "$0",
+   "base_rate": 1.0,
+   "earn_rates": {
+    "RENT_AND_UTILITIES": 2.2,
+    "FOOD_AND_DRINK": 6.6,
+    "TRAVEL": 4.4,
+    "GENERAL_MERCHANDISE": 1.0
+   },
+   "point_value_note": "1x rent (no fee - unique), 3x dining, 2x travel; Bilt points 2.2c each (highest TPG valuation)",
+   "perks": [
+    "Only card earning points on rent without fees",
+    "Transfer to Hyatt/AA/United"
+   ],
+   "best_for": "Renters in the US; most valuable transferable points currency",
+   "fx_fee": 0.0
+  },
+  {
+   "id": "rakuten_card",
+   "name": "Rakuten Card",
+   "country": "JP",
+   "issuer": "Rakuten Card Co.",
+   "network": "Visa/Mastercard/JCB/Amex",
+   "annual_fee": "¥0 — free forever",
+   "base_rate": 1.0,
+   "earn_rates": {
+    "GENERAL_MERCHANDISE": 3.0,
+    "FOOD_AND_DRINK": 1.0,
+    "TRAVEL": 2.0,
+    "ENTERTAINMENT": 1.0
+   },
+   "point_value_note": "1% everywhere; 3x+ on Rakuten Ichiba via SPU program; points = 1 yen each, usable everywhere",
+   "perks": [
+    "SPU multipliers stack with Rakuten Bank/Mobile",
+    "Points usable at konbini, gas, restaurants"
+   ],
+   "best_for": "Rakuten ecosystem shoppers in Japan; default no-fee card",
+   "fx_fee": 1.63
+  },
+  {
+   "id": "jcb_card_w",
+   "name": "JCB Card W",
+   "country": "JP",
+   "issuer": "JCB",
+   "network": "JCB",
+   "annual_fee": "¥0 — free forever (under 40 to apply)",
+   "base_rate": 1.0,
+   "earn_rates": {
+    "GENERAL_MERCHANDISE": 2.0,
+    "FOOD_AND_DRINK": 2.0,
+    "TRAVEL": 1.0,
+    "ENTERTAINMENT": 1.0
+   },
+   "point_value_note": "2x Oki Doki points always (vs standard JCB); up to 10x at Amazon JP, Starbucks JP, 7-Eleven",
+   "perks": [
+    "Double points permanently",
+    "Big partner-store multipliers",
+    "JCB lounge access in Asia"
+   ],
+   "best_for": "Under-40 shoppers in Japan; Amazon JP and konbini spending",
+   "fx_fee": 1.6
+  },
+  {
+   "id": "sony_card",
+   "name": "Sony Card (Sumitomo Mitsui)",
+   "country": "JP",
+   "issuer": "Sumitomo Mitsui Card / Sony Bank",
+   "network": "Visa",
+   "annual_fee": "¥0 — free with WEB statement + My Payment Plan",
+   "base_rate": 0.5,
+   "earn_rates": {
+    "GENERAL_MERCHANDISE": 0.5,
+    "ENTERTAINMENT": 3.0,
+    "FOOD_AND_DRINK": 0.5,
+    "TRAVEL": 0.5
+   },
+   "point_value_note": "V-Points; 3% discount at Sony Store; travel insurance up to 50M yen (Gold)",
+   "perks": [
+    "3% off Sony products",
+    "Domestic+overseas travel insurance",
+    "Sony Bank WALLET pairing for 11-currency FX"
+   ],
+   "best_for": "Sony purchases and travel insurance in Japan",
+   "fx_fee": 2.0
+  }
+ ]
+}

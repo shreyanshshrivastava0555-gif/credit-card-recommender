@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Card Advisor — Credit Card Recommendation AI</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">CA</div>
+    <div>
+      <h1>Card Advisor</h1>
+      <p class="sub">AI credit card recommendations · India / US / Japan</p>
+    </div>
+  </div>
+  <nav id="tabs">
+    <button class="tab active" data-tab="dashboard">Dashboard</button>
+    <button class="tab" data-tab="chat">Chat</button>
+    <button class="tab" data-tab="explore">Explore Cards</button>
+    <button class="tab" data-tab="valuations">Point Values</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ============ DASHBOARD ============ -->
+  <section id="dashboard" class="panel active">
+    <div class="stat-grid" id="stats">
+      <div class="stat"><span class="stat-label">Total spend analyzed</span><span class="stat-value" id="stat-spend">—</span></div>
+      <div class="stat"><span class="stat-label">Transactions</span><span class="stat-value" id="stat-txs">—</span></div>
+      <div class="stat"><span class="stat-label">Projected rewards (best cards)</span><span class="stat-value accent" id="stat-rewards">—</span></div>
+      <div class="stat"><span class="stat-label">Extra vs basic 1% card</span><span class="stat-value green" id="stat-extra">—</span></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card-box">
+        <h2>Spending by category</h2>
+        <div id="profile-bars" class="bars"><p class="muted">Loading…</p></div>
+      </div>
+      <div class="card-box">
+        <h2>ML forecast — this month <span class="badge" id="forecast-model"></span></h2>
+        <div id="forecast-table"><p class="muted">Loading…</p></div>
+      </div>
+    </div>
+
+    <div class="card-box">
+      <h2>Best card per category <span class="badge">from your real spending</span></h2>
+      <div id="reco-list" class="reco-grid"><p class="muted">Loading…</p></div>
+    </div>
+  </section>
+
+  <!-- ============ CHAT ============ -->
+  <section id="chat" class="panel">
+    <div class="card-box chat-box">
+      <div id="chat-log">
+        <div class="msg bot">
+          <p>Ask me which card to use for any purchase — for example:</p>
+          <div class="suggestions">
+            <button class="chip suggest">Booking a flight to Dubai, which card?</button>
+            <button class="chip suggest">Ordering dinner on Swiggy in Bangalore</button>
+            <button class="chip suggest">Best card for fuel in India</button>
+            <button class="chip suggest">Shopping on Amazon in the US</button>
+          </div>
+        </div>
+      </div>
+      <form id="chat-form">
+        <input id="chat-input" type="text" placeholder="e.g. paying rent in the US, best card?" autocomplete="off">
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ EXPLORE ============ -->
+  <section id="explore" class="panel">
+    <div class="card-box">
+      <div class="explore-controls">
+        <input id="search-input" type="text" placeholder="Search ~750 cards… e.g. lounge access lifetime free, 5% cashback online shopping">
+        <div class="chips" id="country-chips">
+          <button class="chip active" data-country="">All</button>
+          <button class="chip" data-country="IN">India</button>
+          <button class="chip" data-country="US">US</button>
+          <button class="chip" data-country="JP">Japan</button>
+        </div>
+      </div>
+      <div id="search-results" class="result-grid"><p class="muted">Type to search the full card knowledge base.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ VALUATIONS ============ -->
+  <section id="valuations" class="panel">
+    <div class="card-box">
+      <h2>What is 1 point worth? <span class="badge" id="tpg-date"></span></h2>
+      <p class="muted">The Points Guy monthly valuations, fetched by <code>scripts/fetch_knowledge.py</code>.</p>
+      <div id="valuation-tables"><p class="muted">Loading…</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Data: Plaid Sandbox · CardInsider (536 IN cards) · miles project (186 US cards) · TPG valuations ·
+     Forecaster trained on IBM 24M transactions</p>
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
